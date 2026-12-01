@@ -24,9 +24,9 @@ function Experience() {
                 </>,
                 <>
                     Modernized legacy applications by migrating{" "}
-                    <strong className="text-primary">Vue 2 (Options API) to Vue 3
-                    (Composition API)</strong>, upgrading Element UI to Element Plus
-                    and Vuex to Pinia, while improving application maintainability.
+                    <strong className="text-primary">Vue 2 (Options API) to Vue 3 (Composition API)</strong>,
+                    upgrading Element UI to Element Plus and Vuex to Pinia,
+                    while improving application maintainability.
                 </>,
                 <>
                     Integrated <strong className="text-primary">RESTful APIs</strong>
@@ -37,12 +37,11 @@ function Experience() {
                 </>,
                 <>
                     Improved application performance and stability through{" "}
-                    <strong className="text-white">legacy code refactoring and UI
-                    optimization</strong>, contributing to a{" "}
+                    <strong className="text-white">legacy code refactoring and UI optimization</strong>,
+                    contributing to a{" "}
                     <strong className="text-primary">25–30% reduction in UI defects.</strong>
                     {" "}Enhanced code quality using SonarQube and contributed to
-                    an <strong className="text-white">AI-powered chatbot interface
-                    using React.js.</strong>
+                    an <strong className="text-white">AI-powered chatbot interface using React.js.</strong>
                 </>
             ]
         }
@@ -51,24 +50,24 @@ function Experience() {
     return (
         <section
             id="experience"
-            className="text-white py-16 md:py-20 relative overflow-hidden"
+            className="text-white py-12 sm:py-16 md:py-20 relative overflow-hidden scroll-mt-24"
         >
 
             {/* Background Glow */}
-            <div className="absolute top-20 right-0 w-72 h-72 bg-primary/10 blur-[120px] rounded-full" />
+            <div className="absolute top-20 right-0 w-48 h-48 sm:w-72 sm:h-72 bg-primary/10 blur-[100px] sm:blur-[120px] rounded-full pointer-events-none" />
 
-            <div className="max-w-5xl mx-auto px-5 md:px-8 lg:px-12 relative z-10">
+            <div className="max-w-5xl mx-auto px-5 sm:px-8 md:px-10 lg:px-12 relative z-10">
 
                 {/* Section Heading */}
-                <div
-                    className="text-center mb-14"
+                <div 
+                    className="text-center mb-8 sm:mb-10 lg:mb-14"
                     data-aos="fade-up"
                 >
-                    <p className="text-primary text-sm uppercase tracking-widest font-semibold mb-3">
+                    <p className="text-primary text-xs sm:text-sm uppercase tracking-widest font-semibold mb-3">
                         Professional Journey
                     </p>
 
-                    <h2 className="text-4xl md:text-5xl font-extrabold">
+                    <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold">
                         Work{" "}
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 to-white">
                             Experience.
@@ -82,68 +81,72 @@ function Experience() {
                         key={exp.id}
                         data-aos="fade-up"
                         data-aos-delay="150"
-                        className="group bg-[#111a3e] border border-[#1f1641] rounded-2xl p-6 md:p-8 hover:border-primary/60 transition-all duration-300"
+                        className="group bg-[#111a3e] border border-[#1f1641] rounded-2xl p-4 sm:p-5 md:p-6 lg:p-8 hover:border-primary/60 transition-all duration-300"
                     >
 
                         {/* Role and Company */}
-                        <div className="flex flex-col md:flex-row md:items-center justify-between gap-5 mb-7">
+                        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 lg:gap-5 mb-6 sm:mb-7">
 
-                            <div className="flex items-start gap-4">
+                            <div className="flex items-start gap-3 sm:gap-4 min-w-0">
 
-                                <div className="shrink-0 w-14 h-14 rounded-xl bg-[#050816] border border-primary/20 flex items-center justify-center group-hover:border-primary transition-colors">
+                                <div className="shrink-0 w-11 h-11 sm:w-14 sm:h-14 rounded-xl bg-[#050816] border border-primary/20 flex items-center justify-center group-hover:border-primary transition-colors">
+                                    <BriefcaseBusiness
+                                        size={22}
+                                        className="text-primary sm:hidden"
+                                    />
                                     <BriefcaseBusiness
                                         size={26}
-                                        className="text-primary"
+                                        className="text-primary hidden sm:block"
                                     />
                                 </div>
 
-                                <div>
-                                    <h3 className="text-xl md:text-2xl font-bold text-white group-hover:text-primary transition-colors">
+                                <div className="min-w-0">
+                                    <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-white group-hover:text-primary transition-colors leading-snug">
                                         {exp.role}
                                     </h3>
 
                                     <div className="flex items-center gap-2 text-gray-400 text-sm mt-2">
                                         <Building2
                                             size={15}
-                                            className="text-primary"
+                                            className="text-primary shrink-0"
                                         />
-                                        {exp.company}
+                                        <span>{exp.company}</span>
                                     </div>
                                 </div>
 
                             </div>
 
                             {/* Duration */}
-                            <div className="flex items-center gap-2 text-sm text-gray-300 bg-[#050816] border border-gray-700 px-4 py-2.5 rounded-full w-fit">
+                            <div className="flex items-center gap-2 text-xs sm:text-sm text-gray-300 bg-[#050816] border border-gray-700 px-3 sm:px-4 py-2.5 rounded-full w-fit">
                                 <Calendar
                                     size={15}
-                                    className="text-primary"
+                                    className="text-primary shrink-0"
                                 />
-                                {exp.date}
+                                <span>{exp.date}</span>
                             </div>
 
                         </div>
 
-                        <div className="border-t border-gray-700/60 my-6" />
+                        <div className="border-t border-gray-700/60 my-5 sm:my-6" />
 
                         {/* Responsibilities */}
-                        <h4 className="text-lg font-semibold mb-6">
+                        <h4 className="text-base sm:text-lg font-semibold mb-5 sm:mb-6">
                             Key Responsibilities & Contributions
                         </h4>
 
-                        <div className="space-y-5">
+                        <div className="space-y-4 sm:space-y-5">
 
                             {exp.responsibilities.map((item, index) => (
                                 <div
                                     key={index}
-                                    className="flex items-start gap-3"
+                                    className="flex items-start gap-2.5 sm:gap-3"
                                 >
                                     <CheckCircle2
                                         size={18}
                                         className="text-primary shrink-0 mt-1"
                                     />
 
-                                    <p className="text-gray-400 text-sm md:text-base leading-relaxed">
+                                    <p className="text-gray-400 text-sm sm:text-base leading-relaxed min-w-0">
                                         {item}
                                     </p>
                                 </div>

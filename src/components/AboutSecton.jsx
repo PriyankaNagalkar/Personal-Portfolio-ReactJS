@@ -2,13 +2,13 @@
 function AboutSection() {
     return (
         <section
-            className="text-white py-16 md:py-20 relative overflow-hidden"
+            className="text-white py-12 sm:py-14 md:py-16 lg:py-20 relative overflow-hidden scroll-mt-24"
             id="about"
         >
             {/* Background Glow */}
-            <div className="absolute top-20 left-0 w-72 h-72 bg-primary/10 blur-[120px] rounded-full" />
+            <div className="absolute top-20 left-0 w-56 sm:w-72 h-56 sm:h-72 bg-primary/10 blur-[100px] sm:blur-[120px] rounded-full pointer-events-none" />
 
-            <div className="max-w-6xl mx-auto px-5 md:px-8 lg:px-16 relative z-10">
+            <div className="max-w-6xl mx-auto px-5 sm:px-8 md:px-10 lg:px-16 relative z-10">
 
                 <div
                     className="max-w-5xl mx-auto text-center"
@@ -17,12 +17,12 @@ function AboutSection() {
                 >
 
                     {/* Section Heading */}
-                    <div className="mb-8">
-                        <p className="text-primary text-sm uppercase tracking-widest font-semibold mb-3">
+                    <div className="mb-6 sm:mb-7 md:mb-8">
+                        <p className="text-primary text-xs sm:text-sm uppercase tracking-widest font-semibold mb-3">
                             Get To Know Me
                         </p>
 
-                        <h2 className="text-4xl md:text-5xl font-extrabold text-white">
+                        <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white">
                             More{" "}
                             <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 to-white">
                                 About
@@ -32,7 +32,7 @@ function AboutSection() {
                     </div>
 
                     {/* About Content */}
-                    <div className="space-y-5 text-gray-400 text-base md:text-lg leading-relaxed">
+                    <div className="max-w-4xl mx-auto space-y-4 sm:space-y-5 md:space-y-6 text-gray-400 text-sm sm:text-base md:text-lg leading-7 md:leading-8">
 
                         <p>
                             I'm a <strong className="text-white font-semibold">Frontend Developer</strong> with{" "}

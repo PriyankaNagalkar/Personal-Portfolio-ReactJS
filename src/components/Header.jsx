@@ -1,76 +1,109 @@
+
 import { useState } from "react"
-import { X, Menu } from 'lucide-react'
+import { X, Menu } from "lucide-react"
 
 function Header() {
     const [isMenuOpen, setIsMenuOpen] = useState(false)
 
     const menuItems = [
-        { name: 'About Me', href: '#about' },
-        { name: 'Skills', href: '#skills' },
-        { name: 'Experience', href: '#experience' },
-        { name: 'Projects', href: '#projects' },
-        { name: 'Education', href: '#education' },
-        { name: 'Certificates', href: '#certificates' },
-        
+        { name: "About Me", href: "#about" },
+        { name: "Skills", href: "#skills" },
+        { name: "Experience", href: "#experience" },
+        { name: "Projects", href: "#projects" },
+        { name: "Education", href: "#education" },
+        { name: "Certificates", href: "#certificates" }
     ]
 
     const scrollToSection = (href) => {
-        setIsMenuOpen(false);
+        setIsMenuOpen(false)
+
         document.querySelector(href)?.scrollIntoView({
-            behavior: 'smooth'
-        });
+            behavior: "smooth",
+            block: "start",
+        })
     }
 
     return (
-        <header className="relative z-50 px-6 py-7">
-            <div className="max-w-7xl mx-auto flex justify-between items-center">
-                <div className="text-white text-3xl font-black cursor-pointer">
-                    PORTFOLIO<span className="text-primary">.</span>
-                </div>
+        <header className="sticky top-0 left-0 w-full z-50 px-5 sm:px-6 py-4 bg-[#111827]/90 backdrop-blur-md border-b border-white/5">
+            <div className="max-w-7xl mx-auto flex items-center justify-between">
 
-                <nav className="hidden md:flex items-center gap-10">
-                    <ul className="flex gap-8">
-                        {menuItems.map((items) => (
-                            <li key={items.name} >
-                                <button onClick={() => scrollToSection(items.href)}
-                                    className="text-gray-300 hover:text-white text-base font-medium transition-colors">
-                                    {items.name}
-                                </button>
-                            </li>
-                        ))}
-                    </ul>
-                    <button onClick={() => scrollToSection('#contact')} className="bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-lg text-base font-semibold transition-all">
+                {/* Logo */}
+                <a href="#home" className="text-2xl font-bold text-white">
+                    <span className="text-transparent bg-clip-text bg-linear-to-r from-cyan-300 via-cyan-200 to-white">Priyanka Nagalkar</span>
+                </a>
+
+                {/* Desktop Navigation */}
+                <nav className="hidden lg:flex items-center gap-5 xl:gap-7">
+                    {menuItems.map((item) => (
+                        <button
+                            key={item.name}
+                            onClick={() => scrollToSection(item.href)}
+                            className="text-gray-300 hover:text-cyan-400 transition-colors text-sm xl:text-base"
+                        >
+                            {item.name}
+                        </button>
+                    ))}
+                    <button
+                        onClick={() => scrollToSection("#contact")}
+                        className="bg-cyan-500 hover:bg-cyan-400 text-[#080d1a] px-5 py-2.5 rounded-lg text-sm xl:text-base font-semibold transition-all duration-300"
+                    >
                         Contact Me
                     </button>
                 </nav>
 
-                <button onClick={() => setIsMenuOpen(!isMenuOpen)} className="md:hidden text-white">
-                    {isMenuOpen ? <X size={32} /> : <Menu size={32} />}
+                {/* Mobile and Tablet Menu Button */}
+                <button
+                    onClick={() => setIsMenuOpen(!isMenuOpen)}
+                    className="lg:hidden text-white"
+                    aria-label={isMenuOpen ? "Close menu" : "Open menu"}
+                    aria-expanded={isMenuOpen}
+                >
+                    {isMenuOpen ? <X size={30} /> : <Menu size={30} />}
                 </button>
-            </div>
-            {isMenuOpen && (
-                <div className="fixed inset-0 bg-black/60 backdrop-blur-sm md:hidden" onClick={() => setIsMenuOpen(false)}>
-                </div>
-            )}
-            <div className={`fixed top-0 right-0 h-full w-80 bg-[#111827] z-50 transition-transform duration-300 md:hidden ${isMenuOpen ? 'translate-x-0' : 'translate-x-full'} p-8 flex flex-col`}>
-                <button className="self-end text-white mb-10" onClick={() => setIsMenuOpen(false)}>
-                    <X size={32} />
-                </button>
-                <ul className="flex flex-col gap-8">
+
+                {/* Overlay */}
+                {isMenuOpen && (
+                    <div
+                        className="fixed inset-0 bg-black/60 backdrop-blur-sm lg:hidden"
+                        onClick={() => setIsMenuOpen(false)}
+                    />
+                )}
+
+                {/* Mobile and Tablet Sidebar */}
+                <div
+                    className={`fixed top-0 right-0 h-dvh w-[min(320px,85vw)] bg-[#111827] z-[60] p-8 flex flex-col gap-7 transition-transform duration-300 lg:hidden ${isMenuOpen ? "translate-x-0" : "translate-x-full"
+                        }`}
+                >
+                    <div className="flex justify-end">
+                        <button
+                            onClick={() => setIsMenuOpen(false)}
+                            className="text-white"
+                            aria-label="Close menu"
+                        >
+                            <X size={28} />
+                        </button>
+                    </div>
+
                     {menuItems.map((item) => (
-                        <li key={item.name}>
-                            <button onClick={() => scrollToSection(item.href)} className="text-white text-xl font-semibold hover:text-primary transition-colors">
-                                {item.name}
-                            </button>
-                        </li>
+                        <button
+                            key={item.name}
+                            onClick={() => scrollToSection(item.href)}
+                            className="text-left text-gray-300 hover:text-cyan-400 text-lg transition-colors"
+                        >
+                            {item.name}
+                        </button>
                     ))}
-                    <li className="pt-6">
-                        <button onClick={() => scrollToSection("#contact")}
-                            className="w-full bg-primary text-white py-4 rounded-xl text-lg font-bold">Contact Me</button>
-                    </li>
-                </ul>
+                    <button
+                        onClick={() => scrollToSection("#contact")}
+                        className="w-full bg-cyan-500 hover:bg-cyan-400 text-[#080d1a] py-3.5 rounded-xl text-base font-bold transition-all duration-300"
+                    >
+                        Contact Me
+                    </button>
+                </div>
+
             </div>
-        </header >
+        </header>
     )
 }
+
 export default Header

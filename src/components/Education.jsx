@@ -10,7 +10,7 @@ function Education() {
             institution: "Sanmati Engineering College, Washim",
             duration: "2017 - 2021",
             details: "Completed Bachelor's degree in Electrical Engineering.",
-            University: "Sant Gadge Baba Amravati University (SGBAU)"
+            University: "SGBAU"
         },
         {
             id: 2,
@@ -19,7 +19,7 @@ function Education() {
             institution: "Government Polytechnic College, Washim",
             duration: "2014 - 2017",
             details: "Completed Diploma in Electrical Engineering.",
-            University: "Sant Gadge Baba Amravati University (SGBAU)"
+            University: "MSBTE"
         }
     ]
 

@@ -1,9 +1,6 @@
 
-import {
-  Mail,
-  ArrowUpRight,
-  Phone
-} from "lucide-react"
+import { Phone } from "lucide-react"
+import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa"
 
 function Contact() {
 
@@ -14,7 +11,7 @@ function Contact() {
     >
       {/* Background Glow */}
       <div className="absolute top-10 left-1/2 -translate-x-1/2
-        w-80 h-80 bg-cyan-500/10 rounded-full blur-[120px]">
+                w-80 h-80 bg-cyan-500/10 rounded-full blur-[120px]">
       </div>
 
       <div className="relative max-w-5xl mx-auto text-center">
@@ -36,7 +33,7 @@ function Contact() {
           Have a project
           <br />
           in <span className="text-transparent bg-clip-text
-            bg-gradient-to-r from-cyan-400 to-blue-500">
+                        bg-gradient-to-r from-cyan-400 to-blue-500">
             mind?
           </span>
         </h2>
@@ -46,7 +43,7 @@ function Contact() {
           data-aos="fade-up"
           data-aos-delay="200"
           className="text-gray-400 text-base md:text-lg
-          max-w-2xl mx-auto mt-7 leading-8"
+                    max-w-2xl mx-auto mt-7 leading-8"
         >
           I'm always excited to explore new opportunities,
           collaborate on interesting projects, and create
@@ -62,10 +59,11 @@ function Contact() {
         >
           <span className="relative flex h-3 w-3">
             <span className="animate-ping absolute inline-flex
-              h-full w-full rounded-full bg-green-400 opacity-75">
+                            h-full w-full rounded-full bg-green-400 opacity-75">
             </span>
+
             <span className="relative inline-flex rounded-full
-              h-3 w-3 bg-green-500">
+                            h-3 w-3 bg-green-500">
             </span>
           </span>
 
@@ -74,65 +72,54 @@ function Contact() {
           </span>
         </div>
 
-        {/* Email Button */}
-        <div
-          data-aos="zoom-in"
-          data-aos-delay="400"
-          className="mt-10"
+
+        {/* Phone Number */}
+        <a
+          href="tel:+919881577384"
+          className="inline-flex items-center gap-2 px-6 py-6 text-cyan-400 hover:bg-cyan-400
+  hover:text-[#080d1a] transition-all duration-300"
         >
-          <a
-            href="mailto:your.email@gmail.com"
-            className="inline-flex items-center gap-3 px-8 py-4
-            bg-cyan-400 text-[#080d1a] font-bold rounded-full
-            hover:bg-cyan-300 hover:shadow-[0_0_30px_rgba(34,211,238,0.35)]
-            hover:-translate-y-1 transition-all duration-300"
-          >
-            <Mail size={20} />
-            Let's Talk
-            <ArrowUpRight size={20} />
-          </a>
-        </div>
+          <Phone size={20} />
+          <span>+919881577384</span>
+        </a>
 
-        {/* Social Links */}
-        <div
-          data-aos="fade-up"
-          data-aos-delay="500"
-          className="mt-14"
-        >
-          <p className="text-gray-500 text-sm mb-5">
-            OR FIND ME ON
-          </p>
+        {/* Connect With Me */}
+        <div className="mt-4">
+          <p className="text-gray-400 mb-4 leading-none">Connect with me</p>
 
-          <div className="flex justify-center gap-5">
-
+          <div className="flex justify-center items-center gap-5">
             <a
-              href="https://github.com/yourusername"
+              href="https://github.com/PriyankaNagalkar"
               target="_blank"
               rel="noreferrer"
               aria-label="GitHub"
-              className="w-12 h-12 flex items-center justify-center
-              rounded-full border border-gray-700 text-gray-300
-              hover:border-cyan-400 hover:text-cyan-400
-              hover:-translate-y-1 transition-all duration-300"
+              className="text-gray-300 hover:text-cyan-400 transition"
             >
-              <Phone size={21} />
+              <FaGithub size={25} />
             </a>
 
             <a
-              href="https://linkedin.com/in/yourusername"
+              href="https://www.linkedin.com/in/priyanka-nagalkar7887/"
               target="_blank"
               rel="noreferrer"
               aria-label="LinkedIn"
-              className="w-12 h-12 flex items-center justify-center
-              rounded-full border border-gray-700 text-gray-300
-              hover:border-cyan-400 hover:text-cyan-400
-              hover:-translate-y-1 transition-all duration-300"
+              className="text-gray-300 hover:text-cyan-400 transition"
             >
-              <Phone size={21} />
+              <FaLinkedin size={25} />
             </a>
 
+            <a
+              href="mailto:nagalkarpriyanka08@gmail.com"
+               target="_blank"
+              aria-label="Email"
+              className="text-gray-300 hover:text-cyan-400 transition"
+            >
+              <FaEnvelope size={25} />
+            </a>
           </div>
         </div>
+
+
 
         {/* Bottom Divider */}
         <div className="border-t border-gray-800 mt-20 pt-7">

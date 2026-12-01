@@ -3,12 +3,12 @@ Designed and developed a responsive personal portfolio to showcase my profession
 Click here to view the App -> https://priyankanagalkar.github.io/Personal-Portfolio-ReactJS/
 
 Tech stacks use - 
- "React.js",
-  "Tailwind CSS",
-  "JavaScript",
-  "Vite",
-  "AOS",
-  "Lucide React"
+  React.js,
+  Tailwind CSS,
+  JavaScript,
+  Vite,
+  AOS,
+  Lucide React
 
 Author-
 GitHub: https://github.com/PriyankaNagalkar

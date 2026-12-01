@@ -1,48 +1,42 @@
 
-import {ArrowUpRight, Code2 } from "lucide-react"
+import { ArrowUpRight, Code2, MonitorSmartphone } from "lucide-react"
 
 function Projects() {
 
     const projects = [
         {
             id: 1,
-            title: "Beauty E-commerce Dashboard",
-            category: "Frontend Development",
+            title: "GlowStore - Beauty E-commerce Web App",
+            category: "Responsive Web Application",
             description:
-                "A responsive beauty shopping application featuring product listing, search, wishlist, cart management and product updates.",
-            technologies: ["React.js", "Context API", "Bootstrap", "CSS"],
-            github: "#",
-            live: "#"
+                "Developed a responsive beauty e-commerce application featuring product browsing, search, filtering, wishlist, cart management, coupon application, checkout validation, and order history. Integrated product data from multiple REST APIs and implemented persistent state management using React Context API and localStorage.",
+            technologies: [
+                "React.js",
+                "Bootstrap",
+                "CSS",
+                "Context API",
+                "REST APIs",
+                "Vite"
+            ],
+            github: "https://github.com/PriyankaNagalkar/E-commerse-Dashboard-ReactJS",
+            live: "https://priyankanagalkar.github.io/E-commerse-Dashboard-ReactJS/"
         },
         {
             id: 2,
-            title: "Business Analytics Dashboard",
-            category: "Web Application",
+            title: "Personal Portfolio",
+            category: "Responsive Web Application",
             description:
-                "An interactive dashboard featuring analytics, dynamic charts, KPI cards, filtering and centralized state management.",
-            technologies: ["React.js", "Redux Toolkit", "Tailwind CSS"],
-            github: "#",
-            live: "#"
-        },
-        {
-            id: 3,
-            title: "Foodie Blog",
-            category: "Web Development",
-            description:
-                "A responsive food blogging website with an attractive interface and user-friendly navigation.",
-            technologies: ["HTML", "CSS", "JavaScript"],
-            github: "#",
-            live: "#"
-        },
-        {
-            id: 4,
-            title: "3DS Entities Widget",
-            category: "Frontend Development",
-            description:
-                "A Vue 3 based embedded widget designed with reusable components and modern frontend architecture.",
-            technologies: ["Vue 3", "Vite", "Pinia", "Element Plus"],
-            github: "#",
-            live: "#"
+                "Designed and developed a responsive personal portfolio to showcase my professional experience, technical skills, and projects. Implemented reusable React components, smooth navigation, scroll animations, and a modern user interface using Tailwind CSS.",
+            technologies: [
+                "React.js",
+                "Tailwind CSS",
+                "JavaScript",
+                "Vite",
+                "AOS",
+                "Lucide React"
+            ],
+            github: "https://github.com/PriyankaNagalkar/Personal-Portfolio-ReactJS",
+            live: "https://priyankanagalkar.github.io/Personal-Portfolio-ReactJS/"
         }
     ]
 
@@ -55,7 +49,7 @@ function Projects() {
             <div className="max-w-7xl mx-auto px-6 lg:px-16 relative z-10">
 
                 {/* Section Heading */}
-                <div className="mb-16" data-aos="fade-up">
+                <div className="mb-16 text-center" data-aos="fade-up">
 
                     <p className="text-primary text-sm uppercase tracking-widest mb-2 font-semibold">
                         My Work
@@ -65,7 +59,7 @@ function Projects() {
                         Featured <span className="text-primary">Projects.</span>
                     </h2>
 
-                    <p className="text-gray-400 mt-4 max-w-2xl">
+                    <p className="text-gray-400 mt-4 max-w-2xl mx-auto">
                         Here are some of my projects showcasing my
                         frontend development skills and technical expertise.
                     </p>
@@ -117,6 +111,12 @@ function Projects() {
                                     </span>
                                 ))}
 
+                            </div>
+
+                            {/* Responsive Design Label */}
+                            <div className="flex items-center gap-2 text-xs text-gray-400 mb-5">
+                                <MonitorSmartphone size={17} className="text-primary" />
+                                <span>Desktop • Tablet • Mobile Responsive</span>
                             </div>
 
                             {/* Project Links */}

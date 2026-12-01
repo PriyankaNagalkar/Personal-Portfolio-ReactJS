@@ -9,6 +9,7 @@ function Header() {
         { name: 'Certificates', href: '#certificates' },
         { name: 'About Me', href: '#about' },
         { name: 'Skills', href: '#skills' },
+        { name: 'Experience', href: '#experience' },
         { name: 'Projects', href: '#projects' }
     ]
 

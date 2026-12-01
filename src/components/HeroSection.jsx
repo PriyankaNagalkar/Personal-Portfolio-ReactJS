@@ -36,12 +36,12 @@ function HeroSection() {
                             </h2>
 
                             <p className="text-gray-400 text-sm mt-2">
-                                5 Years of Experience | React.js | Vue.js | JavaScript
+                                4.5+ Years of Experience | React.js | Vue.js | JavaScript
                             </p>
                         </div>
 
                         <p className="text-gray-300 pt-6 text-center lg:text-left max-w-xl leading-relaxed">
-                            Frontend Developer with 4+ years of experience in HTML, CSS, JavaScript, React.js and Vue.js, specializing
+                            Frontend Developer with 4.5+ years of experience in HTML, CSS, JavaScript, React.js and Vue.js, specializing
 in responsive and high-performance web applications. Skilled in developing reusable components, optimizing
 UI performance, and translating design mockups into pixel-perfect user interfaces, building interactive user
 interfaces and optimizing web performance across devices

@@ -7,9 +7,10 @@ import HeroSection from './components/HeroSection'
 import Education from './components/Education'
 import Certification from './components/Certification'
 import AboutSection from './components/AboutSecton'
-import Experience from './components/Experience'
 import Project from './components/Project'
 import Contact from './components/Contact'
+import TechnicalSkills from './components/TechnicalSkills'
+import Experience from './components/Experience'
 
 function App() {
   useEffect (() => {
@@ -24,11 +25,12 @@ function App() {
     <div className='bg-[#111827] min-h-screen'>
       <Header />
       <HeroSection />
-      <Education />
-      <Certification />
       <AboutSection />
+      <TechnicalSkills />
       <Experience />
       <Project />
+      <Certification />
+      <Education />
       <Contact />
     </div>
   )

@@ -13,7 +13,7 @@ import TechnicalSkills from './components/TechnicalSkills'
 import Experience from './components/Experience'
 
 function App() {
-  useEffect (() => {
+  useEffect(() => {
     AOS.init({
       duration: 1000,
       once: false,
@@ -29,8 +29,8 @@ function App() {
       <TechnicalSkills />
       <Experience />
       <Project />
-      <Certification />
       <Education />
+      <Certification />
       <Contact />
     </div>
   )

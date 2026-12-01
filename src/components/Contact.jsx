@@ -76,6 +76,8 @@ function Contact() {
         {/* Phone Number */}
         <a
           href="tel:+919881577384"
+          data-aos="fade-up"
+          data-aos-delay="400"
           className="inline-flex items-center gap-2 px-6 py-6 text-cyan-400 hover:bg-cyan-400
   hover:text-[#080d1a] transition-all duration-300"
         >
@@ -84,7 +86,8 @@ function Contact() {
         </a>
 
         {/* Connect With Me */}
-        <div className="mt-4">
+        <div className="mt-4" data-aos="fade-up"
+          data-aos-delay="400">
           <p className="text-gray-400 mb-4 leading-none">Connect with me</p>
 
           <div className="flex justify-center items-center gap-5">
@@ -110,7 +113,7 @@ function Contact() {
 
             <a
               href="mailto:nagalkarpriyanka08@gmail.com"
-               target="_blank"
+              target="_blank"
               aria-label="Email"
               className="text-gray-300 hover:text-cyan-400 transition"
             >

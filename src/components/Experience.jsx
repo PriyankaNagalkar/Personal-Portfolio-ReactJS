@@ -70,7 +70,7 @@ function Experience() {
                     <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold">
                         Work{" "}
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 to-white">
-                            Experience.
+                            Experience
                         </span>
                     </h2>
                 </div>

@@ -41,7 +41,7 @@ function Education() {
                     </p>
 
                     <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold">
-                        Education.
+                        Education
                     </h2>
                 </div>
 
@@ -95,10 +95,7 @@ function Education() {
                                 {edu.details}
                             </p>
 
-                            <div className="border-t border-gray-700 pt-4 flex items-center gap-2 text-xs text-primary font-semibold">
-                                <CheckCircle size={14} className="shrink-0" />
-                                Successfully Completed
-                            </div>
+    
 
                         </div>
                     ))}

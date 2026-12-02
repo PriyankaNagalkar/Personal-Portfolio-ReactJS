@@ -27,7 +27,7 @@ function AboutSection() {
                             <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 to-white">
                                 About
                             </span>{" "}
-                            Me.
+                            Me
                         </h2>
                     </div>
 

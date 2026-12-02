@@ -21,20 +21,6 @@ function Contact() {
                     Get In Touch
                 </p>
 
-                {/* Main Heading */}
-                <h2
-                    data-aos="fade-up"
-                    data-aos-delay="100"
-                    className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-tight"
-                >
-                    Have a project
-                    <br />
-                    in{" "}
-                    <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">
-                        mind?
-                    </span>
-                </h2>
-
                 {/* Description */}
                 <p
                     data-aos="fade-up"

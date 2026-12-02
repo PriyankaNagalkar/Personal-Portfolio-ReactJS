@@ -57,7 +57,7 @@ function TechnicalSkills() {
                     <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold">
                         Technical{" "}
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 to-white">
-                            Skills.
+                            Skills
                         </span>
                     </h2>
 

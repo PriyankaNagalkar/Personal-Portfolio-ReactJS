@@ -5,6 +5,7 @@ import profile from "../assets/profile.png"
 function HeroSection() {
     return (
         <section
+            id="home"
             className="relative w-full min-h-[75vh] flex items-center overflow-hidden pt-16 pb-10"
             data-aos="zoom-in-up"
         >
@@ -49,7 +50,7 @@ function HeroSection() {
                         <div className="flex items-center gap-3 pt-7 flex-col sm:flex-row sm:w-max mx-auto lg:mx-0">
 
                             <a
-                                href="#contact"
+                                href="#projects"
                                 className="px-6 md:px-7 py-3 rounded-full relative group
                                 w-full sm:w-max flex justify-center hover:shadow-lg
                                 hover:shadow-cyan-500/30 transition-all duration-300"
@@ -57,7 +58,7 @@ function HeroSection() {
                                 <span className="absolute inset-0 rounded-3xl bg-primary border-2 border-transparent group-hover:scale-105 transition-all" />
 
                                 <span className="relative flex items-center text-white">
-                                    Hire Me
+                                    View My Work
                                 </span>
                             </a>
 

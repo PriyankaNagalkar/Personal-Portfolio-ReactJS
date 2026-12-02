@@ -59,7 +59,7 @@ function Projects() {
                     </p>
 
                     <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold">
-                        Featured <span className="text-primary">Projects.</span>
+                        Featured <span className="text-primary">Projects</span>
                     </h2>
 
                     <p className="text-gray-400 text-sm sm:text-base mt-4 max-w-2xl mx-auto leading-relaxed">

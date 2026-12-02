@@ -36,7 +36,7 @@ function CertificationsSection() {
                     </p>
 
                     <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold">
-                        Certifications.
+                        Certifications
                     </h2>
                 </div>
 

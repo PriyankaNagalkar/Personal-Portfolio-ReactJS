@@ -94,10 +94,6 @@ function CertificationsSection() {
                             {certification.description}
                         </p>
 
-                        <div className="flex items-center gap-2 text-xs sm:text-sm text-primary font-semibold mb-6 sm:mb-7">
-                            <GraduationCap size={17} className="shrink-0" />
-                            Successfully Completed
-                        </div>
 
                         <a
                             href={certificateImage}

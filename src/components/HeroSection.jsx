@@ -63,8 +63,8 @@ function HeroSection() {
                             </a>
 
                             <a
-                                href="/resume.pdf"
-                                download="Priyanka_Nagalkar_Resume.pdf"
+                                href={`${import.meta.env.BASE_URL}Priyanka-Nagalkar-Resume.pdf`}
+                                download="Priyanka-Nagalkar-Resume.pdf"
                                 className="border border-cyan-400 px-6 md:px-7 py-3 rounded-full relative group w-full sm:w-max flex justify-center items-center hover:scale-105 transition-all"
                             >
                                 <Download size={18} className="text-primary" />
